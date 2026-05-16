@@ -1,0 +1,2 @@
+This is my Git learning - 2026
+via GCP VMs
